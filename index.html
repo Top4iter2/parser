@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News Parser — Сапарбеков Эрбол</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div>
+        <span class="badge">Курсовой проект • Python + BS4 + CSV</span>
+        <h1>Парсер новостей IT-сферы</h1>
+        <p class="subtitle">Автоматический сбор заголовков, дат и ссылок • Сапарбеков Эрбол</p>
+      </div>
+      <div class="actions">
+        <button id="refreshBtn" class="btn btn--secondary">Обновить ленту</button>
+        <button id="downloadCsvBtn" class="btn btn--primary" disabled>Скачать CSV</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <input type="text" id="searchInput" class="search-input" placeholder="Поиск по заголовкам новостей...">
+      <span id="counter" class="counter">Загрузка...</span>
+    </div>
+
+    <div id="newsList" class="news-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Разработано в рамках курсовой работы • 2026</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
